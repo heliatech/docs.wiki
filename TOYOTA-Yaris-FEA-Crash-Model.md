@@ -14,6 +14,14 @@
 | [6069] | 2007 | FMVSS208 | 39.80 | 4-DOOR SEDAN |
 | [CEF0610] | 2007 | IIHS ODB | 64.40 | 4-DOOR SEDAN |
 
+## Correlation 
+
+| Location | NODE ID | CHANNEL | Note |
+|--- |--- |--- |--- |
+|Left seat | 319812 | space holder | |
+|Right seat | 319820 | | |
+|Engine top| 319828 | | |
+|Engine bottom | 319836 | | | 
 
 
 [5677]: https://www-nrd.nhtsa.dot.gov/database/VSR/veh/TestDetail.aspx?LJC=5677&existphoto=Y&p_tstno=5677&existreport=Y&r_tstno=5677&existvideo=Y&v_tstno=5677&database=v&tstno=5677 
