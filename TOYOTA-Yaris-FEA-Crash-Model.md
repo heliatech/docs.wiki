@@ -7,7 +7,7 @@
 
 ## Crash Test Data
 
-[YARIS Test Available](https://www-nrd.nhtsa.dot.gov/database/VSR/veh/QueryVehicle.aspx) 
+[YARIS Test Data Search](https://www-nrd.nhtsa.dot.gov/database/VSR/veh/QueryVehicle.aspx) 
 
 | Test No. | MY | Crash Mode | Velocity (kph) | Note |
 | -------- | ---------- | ---------- | -------- | ----- |
